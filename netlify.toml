@@ -1,0 +1,15 @@
+# Netlify Configuration File
+# This file directs Netlify on how to build and route the MediLink Smart Healthcare SPA!
+
+[build]
+  # Commands to build the frontend production assets
+  command = "npm run build"
+  
+  # The directory that contains the compiled static assets to be served
+  publish = "dist"
+
+# Redirect rules to prevent 404s on browser refreshes or manual URL entries within the React Single Page App (SPA)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

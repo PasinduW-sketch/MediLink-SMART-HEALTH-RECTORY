@@ -116,6 +116,9 @@ export default function App() {
   const [emergencyCountdown, setEmergencyCountdown] = useState<number | null>(null);
   const [emergencyStatus, setEmergencyStatus] = useState<string | null>(null);
 
+  // State flag for actual simulated video call component
+  const [showActiveVideoView, setShowActiveVideoView] = useState(false);
+
   // Load All Server Data on Mount
   useEffect(() => {
     fetchAllData();
@@ -1649,9 +1652,6 @@ EHR clinical records standards. Prepared for direct clinical practitioner review
         return null;
     }
   };
-
-  // State flag for actual simulated video call component
-  const [showActiveVideoView, setShowActiveVideoView] = useState(false);
 
   const triggerSimulatedVideoCall = () => {
     setShowActiveVideoView(true);
