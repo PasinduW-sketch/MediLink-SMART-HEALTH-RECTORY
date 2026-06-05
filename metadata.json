@@ -1,0 +1,6 @@
+{
+  "name": "MediLink Smart Healthcare Hub",
+  "description": "Smart medical web & mobile platform featuring telemedicine, AI health assistance, e-prescription tracking, medicine reminders, and emergency services.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
